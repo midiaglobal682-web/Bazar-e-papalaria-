@@ -175,6 +175,20 @@ export function ContactFinaleSection() {
             </a>
           </div>
         </div>
+
+        <div className="mx-auto max-w-[1440px] border-t border-white/10 px-5 py-4 sm:px-8 lg:px-12">
+          <p className="text-xs text-[#FAF6EE]/65 text-center sm:text-right">
+            Desenvolvido por{' '}
+            <a
+              href="https://www.midiaglobaldigital.com.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-display font-semibold text-[#FAF6EE] underline decoration-[#FFD600]/60 underline-offset-4 transition-colors hover:text-[#FFD600] hover:decoration-[#FFD600] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFD600]"
+            >
+              Mídia Global Digital
+            </a>
+          </p>
+        </div>
       </footer>
     </section>
   );
