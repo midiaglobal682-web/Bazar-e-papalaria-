@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-ink: #11131C;
+  --color-ink-soft: #1B1F2E;
+  --color-paper: #FAF6EE;
+  --color-paper-warm: #F3EAD8;
+  --color-pop-yellow: #FFD600;
+  --color-pop-coral: #FF5A36;
+  --color-pop-pink: #FF2E8B;
+  --color-pop-royal: #1B3FFF;
+  --color-pop-cyan: #00D4FF;
+  --color-pop-lime: #B8F227;
+  --color-pop-purple: #7B2CBF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Contemporary Pop Art halftone & notebook textures */
+.bg-halftone-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.25px, transparent 1.25px);
+  background-size: 14px 14px;
+}
+
+.bg-halftone-ink {
+  background-image: radial-gradient(rgba(17, 19, 28, 0.18) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+}
+
+.bg-notebook-grid {
+  background-image:
+    linear-gradient(to right, rgba(27, 63, 255, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 63, 255, 0.11) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bg-notebook-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(17, 19, 28, 0.1) 31px,
+    rgba(17, 19, 28, 0.1) 32px
+  );
+}
+
+/* Pop Art tactile poster shadow */
+.pop-frame-shadow {
+  box-shadow: 10px 10px 0px #11131c;
+}
+
+.pop-frame-shadow-yellow {
+  box-shadow: 10px 10px 0px #ffd600;
+}
+
+.pop-frame-shadow-coral {
+  box-shadow: 10px 10px 0px #ff5a36;
+}
+
+.pop-frame-shadow-cyan {
+  box-shadow: 10px 10px 0px #00d4ff;
+}
+
+/* Reduced motion accessibility safeguard */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

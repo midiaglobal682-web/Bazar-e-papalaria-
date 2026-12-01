@@ -1,0 +1,8 @@
+{
+  "name": "Bazar e Papelaria Maricá",
+  "description": "Papelaria, material escolar, cadernos e escrita, mochilas e acessórios, brinquedos e artigos de bazar no Jardim Marica, Mogi das Cruzes — SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
